@@ -1,5 +1,5 @@
 # 코딩배우기 1(LearnToCode 1)
-[[test]]
+[[1.1 명령 실행하기 [Issuing Command]]]
 
 
 
