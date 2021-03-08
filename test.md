@@ -4,11 +4,31 @@
 
 ***
 
+해당 문제 풀이 영상 [링크](https://www.youtube.com/watch?v=Nhdq-7iqvG0&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO#t=2m28s)
+
+문제 설명 : --
+
+풀이 코드 :
+
+
+`moveForward()`
+
+`moveForward()`
+
+`moveForward()`
+
+`collectGem()`
 
 ***
 
-해당 문제 풀이 영상 [링크](https://www.youtube.com/watch?v=Nhdq-7iqvG0&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO#t=2m28s)
+원포인트 레슨 풀이 코드 :
 
-영상에서 쓰인 풀이 코드 :
-`moveForward()
-moveForward()`
+레슨 링크
+
+
+***
+
+이외 댓글 풀이 코드 :
+
+
+***
