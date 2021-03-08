@@ -1,0 +1,14 @@
+### 문제 1) 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]
+
+![1 문제](https://user-images.githubusercontent.com/45617104/110309595-e4d18580-8044-11eb-8a85-f77ad16daeed.jpg)
+
+***
+
+
+***
+
+해당 문제 풀이 영상 [링크](https://www.youtube.com/watch?v=Nhdq-7iqvG0&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO#t=2m28s)
+
+영상에서 쓰인 풀이 코드 :
+`moveForward()
+moveForward()`
