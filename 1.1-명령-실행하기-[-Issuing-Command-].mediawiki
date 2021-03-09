@@ -5,10 +5,10 @@
  <div style="width:100px">
   <img src="https://user-images.githubusercontent.com/45617104/110313534-e6517c80-8049-11eb-91c5-d2092a59c53b.png" />
  </div>
- <div>
-  {{youtube|1U2DKKqxHgE|300px|200px}}
- </div>
 </div>
+
+{{YouTube|WK8qRNSmhEU|400px|200px|center}}
+
 
 *문제 설명 : --
 
