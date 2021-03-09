@@ -1,0 +1,34 @@
+===1.1 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]===
+
+
+<div>
+ <div style="width:100px">
+  <img src="https://user-images.githubusercontent.com/45617104/110313534-e6517c80-8049-11eb-91c5-d2092a59c53b.png" />
+ </div>
+ <div>
+  {{youtube|1U2DKKqxHgE|300px|200px}}
+ </div>
+</div>
+
+*문제 설명 : --
+
+*풀이 코드 :
+
+```
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+```
+
+
+원포인트 레슨 풀이 코드 :
+
+레슨 링크
+
+
+
+이외 댓글 풀이 코드 :
+
+
+***
