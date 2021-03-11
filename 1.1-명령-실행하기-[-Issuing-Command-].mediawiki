@@ -1,9 +1,9 @@
 =1.1 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]=
 
-==문제 설명 : --== 
+==문제 설명== 
 문제 설명 문장문장문 textextext
 
-==풀이 코드 :==
+==풀이 코드==
 
 ```
 moveForward()
@@ -13,7 +13,7 @@ collectGem()
 ```
 
 
-==원포인트 레슨 풀이 코드 :==
+==원포인트 레슨 풀이 코드==
 ```
 moveForward()
 moveForward()
