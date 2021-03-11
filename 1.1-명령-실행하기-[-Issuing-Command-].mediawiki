@@ -5,8 +5,6 @@
   <img src="https://user-images.githubusercontent.com/45617104/110313534-e6517c80-8049-11eb-91c5-d2092a59c53b.png" />
 </div>
 
-<embedvideo service="youtube">https://www.youtube.com/watch?v=LmjhtWvvCtI</embedvideo>
-
 *문제 설명 : --
 
 *풀이 코드 :
