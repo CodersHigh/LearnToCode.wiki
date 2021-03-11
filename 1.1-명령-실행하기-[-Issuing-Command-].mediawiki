@@ -2,12 +2,9 @@
 
 
 <div>
- <div style="width:100px">
-  <img src="https://user-images.githubusercontent.com/45617104/110313534-e6517c80-8049-11eb-91c5-d2092a59c53b.png" />
- </div>
+  <img style={{width:100px}} src="https://user-images.githubusercontent.com/45617104/110313534-e6517c80-8049-11eb-91c5-d2092a59c53b.png" />
 </div>
 
-{{YouTube|WK8qRNSmhEU|400px|200px|center}}
 
 
 *문제 설명 : --
