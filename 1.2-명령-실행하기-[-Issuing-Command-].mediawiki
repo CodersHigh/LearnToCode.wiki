@@ -1,4 +1,4 @@
-=1.2 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]=
+=1.1 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]=
 
 ==문제 화면== 
 
@@ -11,13 +11,19 @@
 ==풀이 코드==
 
 ```
-
+moveForward()
+moveForward()
+moveForward()
+collectGem()
 ```
 
 
 ==원포인트 레슨 풀이 코드==
 ```
-
+moveForward()
+moveForward()
+moveForward()
+collectGem()
 ```
 
 
@@ -30,5 +36,8 @@
 
 ==이외 댓글 풀이 코드 :==
 ```
-
+moveForward()
+moveForward()
+moveForward()
+collectGem()
 ```
