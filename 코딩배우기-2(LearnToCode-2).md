@@ -11,3 +11,19 @@
 * [[2.2.2 동일한 값 확인하기 [Checking for Equal Values] ]]
 * [[2.2.3 스위치 모으기 [Round up The Switches] ]]
 * [[2.2.4 총 개수 모으기 [Collect The Total] ]]
+---
+2.3 스위프트 설계도로 집짓기
+---
+* [[2.3.1 포털 비활성화하기 [Deactivating a Portal] ]]
+* [[2.3.2 포털 켜기 및 끄기 [Portal On and Off] ]]
+---
+2.4 저 포털 딱 내 타입이야
+---
+* [[2.4.1 올바른 포털 설정하기 [Setting the Right Portal] ]]
+* [[2.4.2 세상의 가장자리 [Corners of the World] ]]
+* [[2.4.3 임의의 장소에 보석놓기 [Random Gems Everywhere] ]]
+---
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
