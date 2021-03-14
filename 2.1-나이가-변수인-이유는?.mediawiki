@@ -1,4 +1,4 @@
-=1.1 명령 실행하기 [Issuing Command][发出命令][コマンドの発行]=
+=2.1 나이가 변수인 이유는?  [ Incrementing The Value , Seeking Seven Gems ]=
 
 ==문제 화면== 
 
