@@ -1,0 +1,59 @@
+=2.1.3 값 증가시키기 [Incrementing The Value][增值][値を増やす]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+보석을 수집할 때마다 현재 변수의 값을 증가시켜보세요.
+
+==문제 풀이==
+잼을 획득할 떄마다 변수의 값을 변경해줍니다. 다만, 이번 문제에서는 변수를 직접 변경해주는 것이 아닌, 변수의 값을 증가시켜서 변경하도록 합니다.
+
+==풀이 코드==
+
+```
+for i in 1...3 {
+  while !isBlocked {
+    moveForward()
+    if isOnGem {
+      collectGem()
+      gemCounter = gemCounter + 1
+    }
+  }
+  turnRight()
+}
+```
+
+
+==원포인트 레슨 풀이 코드==
+
+해당 문제는 다루지 않음
+
+==레슨 링크==
+
+
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+
+
+
+==이외 댓글 풀이 코드 ==
+
+해당 사항 없음
+
+==특이사항 ==
+해당 문제에서 사용된 for문을 while문으로 바꿔보는 도전과제가 있었습니다.
+
+==도전과제 풀이==
+>원포인트 레슨의 해법
+```
+while !isBlocked{
+  moveForward()
+  if isOnGem()
+    collectGem()
+    gemCounter = gemCounter +1
+  }
+  if isBlocked && isBlockedLeft{
+    turnRight()
+  }
+}
+```
