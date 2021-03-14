@@ -8,4 +8,7 @@
 ---
 2.2 낙타 등처럼 생긴 변수 이름 짓기
 ---
-2.1.4 7개의 보석 찾기 [SeekingSevenGems]
+* [[3.1.1 3개의 보석, 4개의 스위치 [Three Gems Four Switches] ]]
+* [[3.1.2 동일한 값 확인하기 [Checking for Equal Values] ]]
+* [[3.1.3 스위치 모으기 [Round up The Switches] ]]
+* [[3.1.4 총 개수 모으기 [Collect The Total] ]]
