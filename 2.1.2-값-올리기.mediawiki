@@ -42,20 +42,5 @@ gemCounter = 5
 
 
 ==이외 댓글 풀이 코드 ==
-```
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-```
+
+해당 사항 없음
