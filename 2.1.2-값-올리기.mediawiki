@@ -1,4 +1,4 @@
-=2.1.3 값 올리기 [Bump Up The Value][提升价值][価値を高める]=
+=2.1.2 값 올리기 [Bump Up The Value][提升价值][価値を高める]=
 
 ==문제 화면== 
 
@@ -42,20 +42,4 @@ gemCounter = 5
 
 
 ==이외 댓글 풀이 코드 ==
-```
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-moveForward()
-collectGem()
-gemCounter += 1
-```
+해당 사항 없음
