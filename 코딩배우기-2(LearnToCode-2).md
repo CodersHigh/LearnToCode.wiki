@@ -27,3 +27,23 @@
 ---
 * [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
 * [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
+2.5 열쇠따기 장인 "전문가"를 소개합니다.
+---
+* [[2.5.1 전문가 초기화하기 [Initializing Your Expert] ]]
+* [[2.5.2 전문가 훈련시키기 [Train Your Expert] ]]
