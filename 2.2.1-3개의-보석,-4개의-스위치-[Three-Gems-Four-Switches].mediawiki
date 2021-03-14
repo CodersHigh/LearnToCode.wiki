@@ -1,0 +1,45 @@
+=2.2.1 3개의 보석, 4개의 스위치 [Three Gems Four Switches][三宝石四开关][3つの宝石4つのスイッチ]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+잼 카운트가 7이 되면 동작을 멈추게끔 만듭니다.
+
+==문제 풀이==
+변수를 비교연산자와 함께 사용하여 불리언 조건식을 생성하면 편리합니다.
+중간에 gemCounter+=1 이 사용됬는데 gemCounter=gemCounter+1 과 동일한 문법입니다. (축약형)
+
+==풀이 코드==
+
+```
+var gemCounter = 0
+
+while gemCounter < 7 {
+  if isBloced {
+    turnLeft()
+    turnLeft()
+  }
+  if isOnGem{
+    collectCem()
+    gemCounter += 1
+  }
+  moveForward()
+}
+```
+
+
+==원포인트 레슨 풀이 코드==
+
+해당 문제는 다루지 않음
+
+==레슨 링크==
+
+
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+
+
+
+==이외 댓글 풀이 코드 ==
+
+==특이사항 ==
