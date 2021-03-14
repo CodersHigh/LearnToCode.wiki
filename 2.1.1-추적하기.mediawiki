@@ -21,18 +21,13 @@ gemCounter = 1
 
 
 ==원포인트 레슨 풀이 코드==
-```
-moveForward()
-moveForward()
-moveForward()
-collectGem()
-```
 
+해당 문제는 다루지 않음
 
 ==레슨 링크==
 
 
-[https://www.youtube.com/channel/UCebXwimGkd5YrhPV7vmqKgA/ 링크 연결 예시]
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 링크 연결 예시]
 
 
 
@@ -42,4 +37,5 @@ moveForward()
 moveForward()
 moveForward()
 collectGem()
+gemCounter += 1
 ```
