@@ -1,0 +1,61 @@
+=2.1.2 값 올리기 [Bump Up The Value][提升价值][価値を高める]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+보석을 수집할 때마다 변수의 값을 바꿔보세요.
+
+==문제 풀이==
+잼을 획득할 떄마다 변수의 값을 변경해줍니다.
+
+==풀이 코드==
+
+```
+moveForward()
+collectGem()
+gemCounter = 1
+moveForward()
+collectGem()
+gemCounter = 2
+moveForward()
+collectGem()
+gemCounter = 3
+moveForward()
+collectGem()
+gemCounter = 4
+moveForward()
+collectGem()
+gemCounter = 5
+```
+
+
+==원포인트 레슨 풀이 코드==
+
+해당 문제는 다루지 않음
+
+==레슨 링크==
+
+
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+
+
+
+==이외 댓글 풀이 코드 ==
+```
+moveForward()
+collectGem()
+gemCounter += 1
+moveForward()
+collectGem()
+gemCounter += 1
+moveForward()
+collectGem()
+gemCounter += 1
+moveForward()
+collectGem()
+gemCounter += 1
+moveForward()
+collectGem()
+gemCounter += 1
+```
