@@ -1,0 +1,45 @@
+=2.1.1 추적하기 [Keeping Track][注意动向][追跡する]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+변수를 생성하여 수집한 보석의 수를 파악해보세요.
+
+==문제 풀이==
+동일하게 전진 후, 잼을 획득합니다. 거기에 마지막에는 획득한 보석의 수를 파악해봅시다.
+
+==풀이 코드==
+
+```
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+gemCounter = 1
+```
+
+
+==원포인트 레슨 풀이 코드==
+```
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+```
+
+
+==레슨 링크==
+
+
+[https://www.youtube.com/channel/UCebXwimGkd5YrhPV7vmqKgA/ 링크 연결 예시]
+
+
+
+==이외 댓글 풀이 코드 :==
+```
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+```
