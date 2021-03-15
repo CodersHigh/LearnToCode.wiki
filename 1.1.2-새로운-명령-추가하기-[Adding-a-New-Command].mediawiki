@@ -1,0 +1,39 @@
+=1.1.2 새로운 명령 추가하기 [Adding_a_New_Command][增加新指令][新しいコマンドの追加]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+Swift 명령을 사용하여 보석을 수집하도록 Byte를 움직여보세요.
+
+==문제 풀이==
+앞으로 한칸 두칸 세칸 가고, CollectGem()을 하면 될 것 같네요.
+
+==풀이 코드==
+
+```
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+```
+
+
+==원포인트 레슨 풀이 코드==
+```
+
+```
+
+
+==레슨 링크==
+
+
+[https://www.youtube.com/watch?v=Nhdq-7iqvG0&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO&index=1 코딩배우기 1탄 01 링크]
+
+
+
+==이외 댓글 풀이 코드 :==
+```
+
+```
+
