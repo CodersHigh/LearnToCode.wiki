@@ -1,0 +1,51 @@
+=2.3.2 포털 켜기 및 끄기 [Portal On and Off][开启和关闭门户][ポータルのオンとオフ]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+포털을 활성화 및 비활성화하여 보석을 수집하고 스위치를 작동시켜 보세요.
+==문제 풀이==
+적절한 시기에 포털을 활성화 및 비활성화하여 속성을 설정하는 것을 연습해보세요. 이 퍼즐에는 purplePortal이라고 알려져 있고, 점 표기법을 사용하여 변경할 수 있는 인스턴스가 있습니다.
+==풀이 코드==
+
+```
+func goAndGetGem() {
+  for i in 1 ... 6 {
+    moveForward()
+    if isOnGem {
+      collectGem()
+    }
+  }
+}
+
+func turnAround() {
+  turnLeft()
+  turnLeft()
+}
+purplePortal.isActive = false
+goAndGetGem()
+turnAround()
+
+purplePortal.isActive = true
+
+goAndGetGem()
+toggleSwitch()
+turnAround()
+
+purplePortal.isActive = false
+goAndGetGem()
+
+
+```
+
+
+==원포인트 레슨 풀이 코드==
+해당 사항 없음
+==레슨 링크==
+
+[https://www.youtube.com/watch?v=iLcB3tVOe4w&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL&index=4/ 코딩배우기 2탄 03 링크]
+
+==이외 댓글 풀이 코드 ==
+
+==특이사항 ==
