@@ -27,7 +27,7 @@ gemCounter = 1
 ==레슨 링크==
 
 
-[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+[https://www.youtube.com/watch?v=iLcB3tVOe4w#t=10s/ 코딩배우기 2탄 01 링크]
 
 
 
