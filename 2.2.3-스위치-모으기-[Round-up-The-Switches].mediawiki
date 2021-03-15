@@ -1,0 +1,45 @@
+=2.2.3 스위치 모으기 [Round up The Switches][汇总开关][スイッチを切り上げる]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+보석을 수집할 때 동일한 수의 스위치를 작동시켜 보세요.
+
+==문제 풀이==
+
+
+==풀이 코드==
+
+```
+var gemCounter = 0
+var switchCounter = 0
+
+while switchCounter < gemCounter || switchCounter == 0 {
+  while !isBlocked{
+    if isOnGem{
+      collectGem()
+      gemCounter += 1
+    }
+    if isOnClosedSwitch && switchCounter < gemCounter {
+      toggleSwitch()
+      switchCounter += 1
+    }
+    moveForward()
+  }
+  turnRight()
+}
+```
+
+
+==원포인트 레슨 풀이 코드==
+
+해당 문제는 다루지 않음
+
+==레슨 링크==
+
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+
+==이외 댓글 풀이 코드 ==
+
+==특이사항 ==
