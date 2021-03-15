@@ -1,0 +1,50 @@
+=2.2.4 총 개수 모으기 [Collect The Total][收集总计][合計を収集する]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+totalGems로 총 개수가 표시되며 개숙 ㅏ임의로 결정되는 보석을 수집해보세요.
+1-12까지의 수 중에서 임의의 수로 생성되는 상수, totalGems가 주어집니다.
+
+==문제 풀이==
+멈추는 조건을 gemCounter가 totalGems에 도달하는 것
+
+==풀이 코드==
+
+```
+let totalGems = randomNumberOfGems
+var gemCounter = 0
+
+while gemCOunter < totalGems {
+  while !isBlocked {
+    if isOnGem{
+      collectGem()
+      gemCounter += 1
+    }
+    moveForward()
+  }
+  if isBlockedLeft{
+    turnRight()
+  } else if isBlockedRight {
+    turnLeft()
+  }
+}
+```
+
+
+==원포인트 레슨 풀이 코드==
+
+해당 문제는 다루지 않음
+
+==레슨 링크==
+
+[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+
+==이외 댓글 풀이 코드 ==
+
+```
+
+```
+
+==특이사항 ==
