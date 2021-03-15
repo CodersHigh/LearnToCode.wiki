@@ -42,4 +42,24 @@ while switchCounter < gemCounter || switchCounter == 0 {
 
 ==이외 댓글 풀이 코드 ==
 
+```
+
+var gemCounter = 0
+var swithCounter = 0
+
+while gemCounter == 0 || gemCounter > swithCounter {
+    moveForward()
+        if isOnGem {
+            collectGem()
+            gemCounter += 1
+        } else if isOnClosedSwitch {
+            toggleSwitch()
+            swithCounter += 1
+    }
+    if isBlocked {
+        turnRight()
+    }
+}
+```
+
 ==특이사항 ==
