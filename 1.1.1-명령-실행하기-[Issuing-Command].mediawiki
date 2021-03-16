@@ -21,10 +21,7 @@ collectGem()
 
 ==원포인트 레슨 풀이 코드==
 ```
-moveForward()
-moveForward()
-moveForward()
-collectGem()
+해당 문제는 다루지 않음
 ```
 
 
