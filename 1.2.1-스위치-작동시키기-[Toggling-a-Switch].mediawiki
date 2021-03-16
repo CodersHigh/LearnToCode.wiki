@@ -52,7 +52,7 @@ toggleSwitch()
 ==레슨 링크==
 
 
-[https://youtu.be/wvsYgx3GLLc?t=31 코딩배우기 1탄 02 링크]
+[https://youtu.be/wvsYgx3GLLc?t=31 코딩배우기 2탄 02 링크]
 
 
 
