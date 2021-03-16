@@ -19,16 +19,9 @@ collectGem()
 gemCounter = 1
 ```
 
-
-==원포인트 레슨 풀이 코드==
-
-해당 문제는 다루지 않음
-
 ==레슨 링크==
 
-
 [https://www.youtube.com/watch?v=BlN02682M14#t=1m40s/ [추적하기] 영상보기]
-
 
 
 ==이외 댓글 풀이 코드 ==
