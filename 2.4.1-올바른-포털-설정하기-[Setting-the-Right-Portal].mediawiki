@@ -1,0 +1,88 @@
+=2.4.1 올바른 포털 설정하기 [Setting the Right Portal][设置正确的门户][適切なポータルの設定]=
+
+==문제 화면== 
+
+
+==문제 설명== 
+각 포털의 상태를 변경하여 보석을 수집해보세요.
+==문제 풀이==
+이 퍼즐에서는 두 개의 포털이 있으며 두 개의 포털을 모두 사용하여 캐릭터를 퍼즐 세상의 다른 부분으로 이동시킵니다. 하지만 일부 지역에서는 걸어야 할 수도 있기 때문에 각 포털 인스턴스를 개별적으로 참조하여 isActive 속성을 변경해야 합니다.
+==풀이 코드==
+
+```
+func turnAround() {
+  turnLeft()
+  turnleft()
+}
+
+bluePortal.isActive = false
+pinkPortal.isActive = false
+
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+turnAround()
+
+pinkPortal.isActive = true
+moveForward()
+turnAround()
+
+moveForward()
+collectGem()
+turnAround()
+bluePortal.isActive = true
+
+
+moveForward()
+moveForward()
+moveForward()
+collectGem()
+turnAround()
+bluePortal.isActive = false
+moveForward()
+moveForward()
+collectGem()
+```
+
+
+==원포인트 레슨 풀이 코드==
+```
+var gemCount = 4
+
+func togglePortal(){
+  pinkPortal.isActive = !pinkPortal.isActive
+  bluePortal.isActive = !bluePortal.isActive
+}
+
+func turnAound(){
+  turnLeft()
+  turnLeft()
+}
+
+func moveNGemGem(){
+  moveForward()
+  if isOnGem{
+    collectGem()
+    gemCount -= 1
+  }
+  if isBlocked {
+    turnAound()
+    togglePortal() 
+  }
+}
+pinkPortal.isActive = false
+bluePortal.isActive = false
+
+while gemCount > 0 {
+  moveNGemGem()
+}
+
+```
+==레슨 링크==
+
+[https://www.youtube.com/watch?v=c8hqVe1EbEI&#t=25s/ [올바른_포털_설정하기] 영상 보기]
+
+==이외 댓글 풀이 코드 ==
+
+==특이사항 ==
