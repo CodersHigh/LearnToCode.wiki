@@ -7,12 +7,14 @@
 움직이기와 돌아서기 명령을 활용하여 보석을 수집하세요.
 
 ==문제 풀이==
-
+moveForward(), moveForward() 한칸 두칸을 가고 나서 turnLeft()가 있네요. 왼쪽으로 돌 수 있습니다 이제. moveForward(), moveForward(), collectGem()을 하고 실행
 
 ==풀이 코드==
 
 ```
 moveForward()
+moveForward()
+turnLeft()
 moveForward()
 moveForward()
 collectGem()
