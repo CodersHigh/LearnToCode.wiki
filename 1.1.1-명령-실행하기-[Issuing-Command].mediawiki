@@ -28,7 +28,7 @@ collectGem()
 ==레슨 링크==
 
 
-[https://youtu.be/Nhdq-7iqvG0?t=90 코딩배우기 1탄 01 링크]
+[https://youtu.be/Nhdq-7iqvG0?t=100 코딩배우기 1탄 01 링크]
 
 
 
