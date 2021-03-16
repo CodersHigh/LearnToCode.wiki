@@ -44,7 +44,7 @@ goAndGetGem()
 해당 사항 없음
 ==레슨 링크==
 
-[https://www.youtube.com/watch?v=iLcB3tVOe4w&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL&index=4/ 코딩배우기 2탄 03 링크]
+[https://www.youtube.com/watch?v=iLcB3tVOe4w&#t=3m56s/ [포털_켜기_및_끄기] 영상 보기]
 
 ==이외 댓글 풀이 코드 ==
 
