@@ -38,7 +38,7 @@ while gemCounter != switchCounter {
 
 ==레슨 링크==
 
-[https://www.youtube.com/watch?v=BlN02682M14&list=PLLFDewH7eSVxWldB5RT3MhzYhRtuYaeQL/ 코딩배우기 2탄 01 링크]
+[https://www.youtube.com/watch?v=LHfBPCw2ZRI#t=5m01s/ [동일한_값_확인하기] 영상보기]
 
 ==이외 댓글 풀이 코드 ==
 
