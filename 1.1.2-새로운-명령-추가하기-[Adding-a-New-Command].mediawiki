@@ -30,7 +30,7 @@ collectGem()
 ==레슨 링크==
 
 
-[https://www.youtube.com/watch?v=Nhdq-7iqvG0&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO&index=1 코딩배우기 1탄 01 링크]
+[https://youtu.be/Nhdq-7iqvG0?t=209 코딩배우기 1탄 01 링크]
 
 
 
