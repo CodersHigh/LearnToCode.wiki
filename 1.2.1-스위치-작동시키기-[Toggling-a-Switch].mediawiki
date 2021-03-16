@@ -9,32 +9,22 @@
 ==문제 풀이==
 - toggleSwitch()라는 명령을 이용
 
-- 보석이 있는 곳까지 이동
-
+- 보석이 있는 곳까지 이동 ->
+moveForward(),
+moveForward(),
+turnLeft(),
 moveForward()
 
-moveForward()
-
-turnLeft()
-
-moveForward()
-
-- 보석을 수집
-
+- 보석을 수집 ->
 collectGem()
 
-- 스위치가 있는 곳까지 이동
-
+- 스위치가 있는 곳까지 이동 ->
+moveForward(),
+turnLeft(),
+moveForward(),
 moveForward()
 
-turnLeft()
-
-moveForward()
-
-moveForward()
-
-- 스위치 작동
-
+- 스위치 작동 ->
 toggleSwitch()
 
 ==풀이 코드==
