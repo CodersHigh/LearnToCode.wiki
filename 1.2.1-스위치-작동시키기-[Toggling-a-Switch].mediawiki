@@ -7,12 +7,35 @@
 보석을 수집한 다음 스위치를 켜세요.
 
 ==문제 풀이==
-
+toggleSwitch()라는 명령을 이용
+보석이 있는 곳까지 이동 
+moveForward()
+moveForward()
+turnLeft()
+moveForward()
+보석을 수집
+collectGem()
+스위치가 있는 곳까지 이동
+moveForward()
+turnLeft()
+moveForward()
+moveForward()
+스위치 작동
+toggleSwitch()
 
 ==풀이 코드==
 
 ```
--
+moveForward()
+moveForward()
+turnLeft()
+moveForward()
+collectGem()
+moveForward()
+turnLeft()
+moveForward()
+moveForward()
+toggleSwitch()
 ```
 
 
@@ -25,7 +48,7 @@
 ==레슨 링크==
 
 
-[https://www.youtube.com/watch?v=wvsYgx3GLLc&list=PLLFDewH7eSVw4QxZ-5XbxFfBcx8xppqsO&index=2 코딩배우기 1탄 02 링크]
+[https://youtu.be/wvsYgx3GLLc?t=31 코딩배우기 1탄 02 링크]
 
 
 
