@@ -36,7 +36,7 @@ gemCounter = 5
 
 ==레슨 링크==
 
-[https://www.youtube.com/watch?v=BlN02682M14#t=2m35s/ [값 올리기] 영상보기]
+[https://www.youtube.com/watch?v=BlN02682M14#t=2m35s/ [값_올리기] 영상보기]
 
 ==이외 댓글 풀이 코드 ==
 
