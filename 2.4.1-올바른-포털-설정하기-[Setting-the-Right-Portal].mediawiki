@@ -84,5 +84,24 @@ while gemCount > 0 {
 [https://www.youtube.com/watch?v=c8hqVe1EbEI&#t=25s/ [올바른_포털_설정하기] 영상 보기]
 
 ==이외 댓글 풀이 코드 ==
+```
+var gemCounter = 0
+bluePortal.isActive = !bluePortal.isActive
+pinkPortal.isActive = !pinkPortal.isActive 
+
+while gemCounter < 4 {
+    while !isBlocked {
+        moveForward()
+        if isOnGem {
+            collectGem()
+            gemCounter += 1
+        }
+    }
+    bluePortal.isActive = !bluePortal.isActive
+    pinkPortal.isActive = !pinkPortal.isActive 
+    turnRight()
+    turnRight()
+}
+```
 
 ==특이사항 ==
