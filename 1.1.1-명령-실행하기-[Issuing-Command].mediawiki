@@ -34,9 +34,6 @@ collectGem()
 
 ==이외 댓글 풀이 코드 :==
 ```
-moveForward()
-moveForward()
-moveForward()
-collectGem()
+없음
 ```
 
